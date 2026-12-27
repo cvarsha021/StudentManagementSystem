@@ -1,24 +1,23 @@
 
+import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Main {
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("===== STUDENT MANAGEMENT SYSTEM =====");
-        System.out.println("1. Add Student");
-        System.out.println("2. View Students");
-        System.out.println("3. Search Student");
-        System.out.println("4. Update Student");
-        System.out.println("5. Delete Student");
-        System.out.println("6. Exit");
+        ArrayList<String> students = new ArrayList<>();
 
-        System.out.print("Enter your choice: ");
+        System.out.print("Enter student name: ");
+        String name = sc.nextLine();
 
-        int choice = sc.nextInt();
+        students.add(name);
 
-        System.out.println("You selected: " + choice);
+        System.out.println("Student added successfully!");
+
+        System.out.println("Student List: " + students);
 
         sc.close();
     }
